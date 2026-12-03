@@ -161,13 +161,13 @@ integration contract, prompt caching is a cache in front of an expensive call.
 Four exams in 12 days, then a pause. Prep before the first exam: around 10
 days.
 
-| Date (2026) | Exam | Score | Gap |
-|---|---|---|---|
-| Sep 5 | Architect – Foundations | 880 | — |
-| Sep 9 | Architect – Professional | 882 | +4 days |
-| Sep 13 | Associate – Foundations | 950 | +4 days |
-| Sep 17 | Developer – Foundations | 985 | +4 days |
-| Nov 25 | Developer – Professional | 911 | +10 weeks |
+| Date (2026) | Exam | Gap |
+|---|---|---|
+| Sep 5 | Architect – Foundations | Start |
+| Sep 9 | Architect – Professional | +4 days |
+| Sep 13 | Associate – Foundations | +4 days |
+| Sep 17 | Developer – Foundations | +4 days |
+| Nov 25 | Developer – Professional | +10 weeks |
 
 The four-day gaps worked because each exam reused most of the previous one's
 material.
