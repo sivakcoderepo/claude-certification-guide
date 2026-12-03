@@ -26,16 +26,15 @@ anything here disagrees with the official exam guide, the guide wins.
 
 Five certifications, three role paths.
 
-| Certification | Code | Built for | Fee (USD) | My score |
-|---|---|---|---|---|
-| Associate – Foundations | CCAO-F | Anyone using Claude at work: BAs, PMs, consultants | $99 | 950 |
-| Developer – Foundations | CCDV-F | Engineers building on the API, SDK, Claude Code, MCP | $125 | 985 |
-| Developer – Professional | CCDV-P | Engineers running Claude systems in production | $175 | 911 |
-| Architect – Foundations | CCAR-F | Solution architects designing agent systems | $125 | 880 |
-| Architect – Professional | CCAR-P | Enterprise architects: integration, governance, evaluation | $175 | 882 |
+| Certification | Code | Built for | Fee (USD) |
+|---|---|---|---|
+| Associate – Foundations | CCAO-F | Anyone using Claude at work: BAs, PMs, consultants | $99 |
+| Developer – Foundations | CCDV-F | Engineers building on the API, SDK, Claude Code, MCP | $125 |
+| Developer – Professional | CCDV-P | Engineers running Claude systems in production | $175 |
+| Architect – Foundations | CCAR-F | Solution architects designing agent systems | $125 |
+| Architect – Professional | CCAR-P | Enterprise architects: integration, governance, evaluation | $175 |
 
-Fees are list price before partner-tier discounts. Scores are scaled out of
-1,000.
+Fees are list price before partner-tier discounts.
 
 The three ladders: Associate is standalone; Developer goes Foundations to
 Professional; Architect goes Foundations to Professional. The Professional
