@@ -66,16 +66,16 @@ which fix, which trade-off — and that should shape how you prepare.
 How hard each one felt to me, easiest first. This is my own read of effort and
 depth, not an official rating.
 
-| Rank | Certification | Level | My score |
-|---|---|---|---|
-| 1 | Associate – Foundations | Entry: concepts and usage | 950 |
-| 2 | Developer – Foundations | Moderate: needs hands-on API work | 985 |
-| 3 | Architect – Professional | Moderate-hard: governance and evaluation | 882 |
-| 4 | Architect – Foundations | Hard: broad design trade-offs | 880 |
-| 5 | Developer – Professional | Hardest: production operations | 911 |
+| Rank | Certification | Level |
+|---|---|---|
+| 1 | Associate – Foundations | Entry: concepts and usage |
+| 2 | Developer – Foundations | Moderate: needs hands-on API work |
+| 3 | Architect – Professional | Moderate-hard: governance and evaluation |
+| 4 | Architect – Foundations | Hard: broad design trade-offs |
+| 5 | Developer – Professional | Hardest: production operations |
 
-Scores don't map neatly to difficulty. Architect – Professional came four days
-after Architect – Foundations, so the overlap helped a lot.
+Architect – Professional came four days after Architect – Foundations, so the
+overlap helped a lot.
 
 ## Where to start
 
